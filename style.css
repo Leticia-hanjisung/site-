@@ -1,0 +1,35 @@
+    @keyframes color-change {
+  0%   { color:  #ffc6fd; }
+  5%    {color:  #FD98FB}
+  12%   { color: #ffc6fd; }
+  25%   { color: white; }
+  50%  { color:  #e5ffa2; }
+  37%  { color:  #D6FF6B; }
+  75%   { color: #e5ffa2; }
+  100% { color:  white; }
+}
+     
+     
+     body {
+    font-family: Arial,  sans-serif; /* Font family */
+    font-size: 11px; /* O tamanho da fonte principal<p></p> tag  */
+    background-color: #000000; /* A cor do plano de fundo da página */
+    color: black; /* A cor do texto */ 
+}
+h1 {
+    color: white; /* A cor do cabeçalho */
+    font-size: 30px; /* A cor da fonte do cabeçalho */
+    font-family: inter; /* A font usada no cabeçalho*/
+    text-decoration-color: #ffffff; 
+}
+h2 {
+    color: white; /* A cor do cabeçalho */
+    font-size: 30px; /* A cor da fonte do cabeçalho */
+    font-family: inter; /* A font usada no cabeçalho*/
+     text-decoration-color: #ffffff; 
+}
+h2:hover,
+p:hover,
+li:hover,
+ h1:hover { animation: color-change 5s infinite; }
+
